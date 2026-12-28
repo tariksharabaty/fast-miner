@@ -122,6 +122,6 @@ git clone https://github.com/tariksharabaty/o-lib.git
 
 ---
 
-<p align="center"><a href="https://oidioom.com"><img src=".github/assets/oidioom-logo.svg" width="40" alt="Oidioom"></a></p>
-<p align="center"><b>by Oidioom — Tarek Sharabaty</b><br>
-<a href="https://oidioom.com">oidioom.com</a> · <a href="https://github.com/tariksharabaty">GitHub</a> · <a href="https://modrinth.com/organization/oidioomstudio">Modrinth</a> · <a href="https://gear.oidioom.com">Gear</a> · <a href="https://www.instagram.com/oidioom">Instagram</a></p>
+<p align="center"><a href="https://github.com/oidioom"><img src=".github/assets/oidioom-logo.svg" width="44" alt="Oidioom"></a></p>
+<p align="center"><b>by <a href="https://github.com/oidioom">Oidioom</a> — <a href="https://l.oidioom.com/tariksby">Tarek Sharabaty</a></b><br>
+<a href="https://oidioom.com">oidioom.com</a> · <a href="https://github.com/oidioom">@oidioom</a> · <a href="https://modrinth.com/organization/oidioomstudio">Modrinth</a> · <a href="https://gear.oidioom.com">Gear</a> · <a href="https://www.instagram.com/oidioom">Instagram</a> · <a href="https://l.oidioom.com/tariksby">Tarek Sharabaty</a></p>
